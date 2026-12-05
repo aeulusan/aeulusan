@@ -1,7 +1,13 @@
-# Ali Emre Ulusan
+# Ali Ulusan
 
-I do solutions engineering: take a messy real-world operation, wire AI agents and
-APIs into it, and keep the result running in production.
+Senior AI Product Manager at JPMorgan Chase, working on agentic AI for the
+self-directed investing platform — AI agent design, LLM evaluation, and AI
+governance in one of the most regulated environments there is. Before that:
+seven years at PwC as a technical lead for banks and broker-dealers, and before
+that, solutions engineering at ConsenSys.
+
+This GitHub is the hands-on side: production systems I design, build, and
+operate end to end myself.
 
 ## Featured work
 
@@ -18,16 +24,22 @@ in the loop. Running nightly in production. Includes a real
 **[hairpath](https://github.com/aeulusan/hairpath)** — AI-assisted hair-loss
 assessment and neutral clinic research. TypeScript/Next.js/Postgres.
 
-## What I work with
+## Focus areas
 
-- **AI agents in production**: scheduled cloud agents, MCP connectors, prompt-as-system
-  design, guardrails, degraded-mode fallbacks
-- **Integration plumbing**: CRM (HubSpot) data models and APIs, OAuth lifecycles,
-  webhook pipelines, ad-platform attribution (gclid / Meta click-to-WhatsApp)
-- **Keeping it honest**: postmortems, evals, secrets placed by blast radius
+- **AI agents in production** — scheduled cloud agents, MCP connectors,
+  prompt-as-system design, guardrails, degraded-mode fallbacks
+- **LLM evaluation & governance** — what I do at day-job scale; here it shows up
+  as eval suites and postmortems on my own systems
+- **Integration plumbing** — CRM (HubSpot) data models and APIs, OAuth lifecycles,
+  webhook pipelines, ad attribution (gclid / Meta click-to-WhatsApp)
+- **Fintech & wealth** — trading, investing, and genAI products from discovery to
+  production at Chase; broker-dealer platform work at PwC
 
-## Background
+## Why a clinic?
 
-Business side first, then the tooling to run it: I operate the commercial side of a
-family medical clinic, and most of what's here exists because something real needed
-measuring, automating, or fixing.
+My family runs a medical clinic, and I operate its commercial side remotely.
+Everything here exists because something real needed measuring, automating, or
+fixing — which keeps me honest about what production actually demands: credential
+lifecycles, timezone math, fallback channels, and postmortems when they fail.
+
+📍 New York · [LinkedIn](https://www.linkedin.com/in/aliulusan)
