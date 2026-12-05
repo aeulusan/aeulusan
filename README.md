@@ -24,6 +24,14 @@ in the loop. Running nightly in production. Includes a real
 **[hairpath](https://github.com/aeulusan/hairpath)** — AI-assisted hair-loss
 assessment and neutral clinic research. TypeScript/Next.js/Postgres.
 
+**Also in production (private repos)** — the clinic's full commercial web stack,
+built and operated end to end: a multilingual (TR/EN/DE/IT) Next.js site with
+Sanity as the CMS, HubSpot-integrated forms, and a WhatsApp-first lead pipeline
+that captures the Google Ads click (gclid) and Meta click-to-WhatsApp referral at
+the landing page, carries it through the chat conversation, and writes source
+attribution onto the CRM contact automatically — so every WhatsApp lead arrives
+in HubSpot already knowing which ad paid for it.
+
 ## Focus areas
 
 - **AI agents in production** — scheduled cloud agents, MCP connectors,
