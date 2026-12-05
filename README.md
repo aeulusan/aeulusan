@@ -1,13 +1,13 @@
-# Ali Ulusan
+# Ali Ulusan — AI Product & Solutions
 
-Senior AI Product Manager at JPMorgan Chase, working on agentic AI for the
-self-directed investing platform — AI agent design, LLM evaluation, and AI
-governance in one of the most regulated environments there is. Before that:
-seven years at PwC as a technical lead for banks and broker-dealers, and before
-that, solutions engineering at ConsenSys.
+I work the whole arc from product to production: Senior AI Product Manager at
+JPMorgan Chase on agentic AI for the self-directed investing platform — AI agent
+design, LLM evaluation, and AI governance in one of the most regulated
+environments there is. Before that: seven years at PwC as a technical lead for
+banks and broker-dealers, and before that, solutions engineering at ConsenSys.
 
-This GitHub is the hands-on side: production systems I design, build, and
-operate end to end myself.
+This GitHub is the solutions half of that brand: production systems I design,
+build, and operate end to end myself.
 
 ## Featured work
 
