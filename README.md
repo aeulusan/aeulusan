@@ -6,8 +6,11 @@ design, LLM evaluation, and AI governance in one of the most regulated
 environments there is. Before that: seven years at PwC as a technical lead for
 banks and broker-dealers, and before that, solutions engineering at ConsenSys.
 
-This GitHub is the solutions half of that brand: production systems I design,
-build, and operate end to end myself.
+Alongside the day job, I stay hands-on: scheduled cloud agents, CRM data models,
+OAuth lifecycles, ad attribution pipelines, and the delivery plumbing in between —
+all built for a real business that depends on them nightly, and all useful for
+keeping my product and governance work honest about what AI in production actually
+demands. This GitHub is that half of the work.
 
 ## Featured work
 
@@ -46,8 +49,9 @@ in HubSpot already knowing which ad paid for it.
 ## Why a clinic?
 
 My family runs a medical clinic, and I operate its commercial side remotely.
-Everything here exists because something real needed measuring, automating, or
-fixing — which keeps me honest about what production actually demands: credential
-lifecycles, timezone math, fallback channels, and postmortems when they fail.
+Nothing here is a portfolio exercise: every system exists because something real
+needed measuring, automating, or fixing, and every design decision was paid for
+in credential lifecycles, timezone math, fallback channels, and postmortems when
+they failed. That's the kind of operating experience you can't get from a demo.
 
 📍 New York · [LinkedIn](https://www.linkedin.com/in/aliulusan)
