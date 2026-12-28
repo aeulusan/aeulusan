@@ -1,57 +1,29 @@
-# Ali Ulusan — AI Product & Solutions
+# Ali Ulusan
 
-I work the whole arc from product to production: Senior AI Product Manager at
-JPMorgan Chase on agentic AI for the self-directed investing platform — AI agent
-design, LLM evaluation, and AI governance in one of the most regulated
-environments there is. Before that: seven years at PwC as a technical lead for
-banks and broker-dealers, and before that, solutions engineering at ConsenSys.
+I'm a Senior AI Product Manager at JPMorgan Chase. I work on AI agents for self-directed investing, including how we evaluate their answers and decide what they can do.
 
-Alongside the day job, I stay hands-on: scheduled cloud agents, CRM data models,
-OAuth lifecycles, ad attribution pipelines, and the delivery plumbing in between —
-all built for a real business that depends on them nightly, and all useful for
-keeping my product and governance work honest about what AI in production actually
-demands. This GitHub is that half of the work.
+Before Chase, I spent seven years at PwC as a technical lead for banks and broker-dealers. Earlier in my career, I worked in solutions engineering at ConsenSys.
 
-## Featured work
+## Projects
 
-**[clinic-commercial-ops](https://github.com/aeulusan/clinic-commercial-ops)** —
-A scheduled cloud AI agent that compiles a nightly executive brief on a medical
-clinic's commercial operations: sales activity per rep, lead flow with Meta/Google
-ad attribution, response-SLA compliance, deal movement, and online-reputation
-monitoring — emailed every evening through an authenticated relay, with no laptop
-in the loop. Running nightly in production. Includes a real
-[incident postmortem](https://github.com/aeulusan/clinic-commercial-ops/blob/main/docs/POSTMORTEM.md)
-(OAuth token lifecycle, diagnosed across three log layers) and a pytest eval suite.
-*Commercial side only — no medical data or systems.*
+### [ETF Portfolio Builder](https://github.com/aeulusan/snowflake-etf-portfolio-builder)
 
-**[hairpath](https://github.com/aeulusan/hairpath)** — AI-assisted hair-loss
-assessment and neutral clinic research. TypeScript/Next.js/Postgres.
+A client asks, “If we switch funds but keep the same mix of stocks and bonds, how much more will I pay each year?”
 
-**Also in production (private repos)** — the clinic's full commercial web stack,
-built and operated end to end: a multilingual (TR/EN/DE/IT) Next.js site with
-Sanity as the CMS, HubSpot-integrated forms, and a WhatsApp-first lead pipeline
-that captures the Google Ads click (gclid) and Meta click-to-WhatsApp referral at
-the landing page, carries it through the chat conversation, and writes source
-attribution onto the CRM contact automatically — so every WhatsApp lead arrives
-in HubSpot already knowing which ad paid for it.
+I built a proof of concept in Snowflake that lets a financial advisor answer in dollars. In [the walkthrough](https://github.com/aeulusan/snowflake-etf-portfolio-builder/blob/main/docs/demo.md), I use Cortex Analyst to compare two funds, then switch one holding in Streamlit. SQL checks that the allocation still adds up and calculates the change in annual expenses.
 
-## Focus areas
+### [Clinic Commercial Operations](https://github.com/aeulusan/clinic-commercial-ops)
 
-- **AI agents in production** — scheduled cloud agents, MCP connectors,
-  prompt-as-system design, guardrails, degraded-mode fallbacks
-- **LLM evaluation & governance** — what I do at day-job scale; here it shows up
-  as eval suites and postmortems on my own systems
-- **Integration plumbing** — CRM (HubSpot) data models and APIs, OAuth lifecycles,
-  webhook pipelines, ad attribution (gclid / Meta click-to-WhatsApp)
-- **Fintech & wealth** — trading, investing, and genAI products from discovery to
-  production at Chase; broker-dealer platform work at PwC
+My family runs a medical clinic. I help manage its commercial operations remotely. I used to spend evenings checking HubSpot to see which inquiries still needed a reply.
 
-## Why a clinic?
+I built an agent that emails me a nightly report on sales activity, ad performance and customer feedback. For a week I got the mobile alerts but no email. I wrote up [how I traced the delivery failure](https://github.com/aeulusan/clinic-commercial-ops/blob/main/docs/POSTMORTEM.md).
 
-My family runs a medical clinic, and I operate its commercial side remotely.
-Nothing here is a portfolio exercise: every system exists because something real
-needed measuring, automating, or fixing, and every design decision was paid for
-in credential lifecycles, timezone math, fallback channels, and postmortems when
-they failed. That's the kind of operating experience you can't get from a demo.
+### [HairPath](https://github.com/aeulusan/hairpath)
 
-📍 New York · [LinkedIn](https://www.linkedin.com/in/aliulusan)
+I built [HairPath](https://hairpath.io) for people trying to understand hair loss and research clinics. It offers an educational photo assessment and links clinic summaries to the public discussions behind them. I built it with Next.js, TypeScript and PostgreSQL.
+
+## Interests
+
+I’m interested in how teams evaluate AI products, especially when a wrong answer could affect an investment decision.
+
+New York · [LinkedIn](https://www.linkedin.com/in/aliulusan)
