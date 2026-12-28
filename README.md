@@ -10,7 +10,9 @@ Before Chase, I spent seven years at PwC as a technical lead for banks and broke
 
 A client asks, “If we switch funds but keep the same mix of stocks and bonds, how much more will I pay each year?”
 
-I built a proof of concept in Snowflake that lets a financial advisor answer in dollars. In [the walkthrough](https://github.com/aeulusan/snowflake-etf-portfolio-builder/blob/main/docs/demo.md), I use Cortex Analyst to compare two funds, then switch one holding in Streamlit. SQL checks that the allocation still adds up and calculates the change in annual expenses.
+I built a proof of concept that helps a financial advisor answer in dollars. I used real ETF data from **ETF Global on Snowflake Marketplace** for a hypothetical $50,000 portfolio.
+
+In [the walkthrough](https://github.com/aeulusan/snowflake-etf-portfolio-builder/blob/main/docs/demo.md), I compare two funds with Cortex Analyst and switch one holding in Streamlit. The estimated annual cost goes up by $3.60. The mix of stocks and bonds stays the same.
 
 ### [Clinic Commercial Operations](https://github.com/aeulusan/clinic-commercial-ops)
 
